@@ -1,0 +1,140 @@
+{
+ "full_duration": 63.750125,
+ "sentence_sum_raw": 69.030042,
+ "scale": 0.9235127656448479,
+ "sentences": [
+  {
+   "sentence": "In nineteen twenty-five, a stray dog crossed a border, and two armies followed.",
+   "start": 0.0,
+   "end": 3.956,
+   "duration": 3.956,
+   "words": 13
+  },
+  {
+   "sentence": "Greece and Bulgaria had argued over Macedonia for years, so their frontier near Petrich was already tense.",
+   "start": 3.956,
+   "end": 9.417,
+   "duration": 5.461,
+   "words": 17
+  },
+  {
+   "sentence": "On the eighteenth of October, a Greek soldier reportedly chased his stray dog across the Demir Kapia pass.",
+   "start": 9.417,
+   "end": 14.604,
+   "duration": 5.187,
+   "words": 18
+  },
+  {
+   "sentence": "Bulgarian sentries fired and killed him.",
+   "start": 14.604,
+   "end": 16.562,
+   "duration": 1.958,
+   "words": 6
+  },
+  {
+   "sentence": "Greece claimed its outpost had been attacked instead.",
+   "start": 16.562,
+   "end": 19.122,
+   "duration": 2.56,
+   "words": 8
+  },
+  {
+   "sentence": "Bulgaria called it a misunderstanding and offered a joint inquiry.",
+   "start": 19.122,
+   "end": 22.394,
+   "duration": 3.272,
+   "words": 10
+  },
+  {
+   "sentence": "Greece demanded punishment, an apology, and compensation within forty-eight hours.",
+   "start": 22.394,
+   "end": 26.459,
+   "duration": 4.065,
+   "words": 10
+  },
+  {
+   "sentence": "Luckily, diplomats had two days to talk.",
+   "start": 26.459,
+   "end": 28.609,
+   "duration": 2.15,
+   "words": 7
+  },
+  {
+   "sentence": "Unluckily, neither side trusted the other enough to wait.",
+   "start": 28.609,
+   "end": 31.553,
+   "duration": 2.943,
+   "words": 9
+  },
+  {
+   "sentence": "On the twenty-second, Greek troops crossed into Bulgaria and advanced on Petrich.",
+   "start": 31.553,
+   "end": 35.262,
+   "duration": 3.71,
+   "words": 12
+  },
+  {
+   "sentence": "Defenders dug in around the town, and both sides rushed reinforcements to the hills.",
+   "start": 35.262,
+   "end": 39.081,
+   "duration": 3.819,
+   "words": 14
+  },
+  {
+   "sentence": "The fighting was brief, but not harmless: about fifty people died on the Bulgarian side, mostly civilians.",
+   "start": 39.081,
+   "end": 44.104,
+   "duration": 5.023,
+   "words": 17
+  },
+  {
+   "sentence": "Think of a spark in a room soaked in petrol.",
+   "start": 44.104,
+   "end": 46.446,
+   "duration": 2.341,
+   "words": 10
+  },
+  {
+   "sentence": "The dog was the spark, not the fuel.",
+   "start": 46.446,
+   "end": 48.595,
+   "duration": 2.15,
+   "words": 8
+  },
+  {
+   "sentence": "Bulgaria appealed to the League of Nations, which ordered an immediate ceasefire.",
+   "start": 48.595,
+   "end": 52.414,
+   "duration": 3.819,
+   "words": 12
+  },
+  {
+   "sentence": "It came just hours before a larger Greek attack on Petrich.",
+   "start": 52.414,
+   "end": 55.549,
+   "duration": 3.135,
+   "words": 11
+  },
+  {
+   "sentence": "The League ordered Greece to withdraw and pay forty-five thousand pounds.",
+   "start": 55.549,
+   "end": 58.794,
+   "duration": 3.244,
+   "words": 11
+  },
+  {
+   "sentence": "Both countries accepted.",
+   "start": 58.794,
+   "end": 60.177,
+   "duration": 1.384,
+   "words": 3
+  },
+  {
+   "sentence": "So the dog crossed a line on a map; people chose how far to follow.",
+   "start": 60.177,
+   "end": 63.75,
+   "duration": 3.573,
+   "words": 15
+  }
+ ]
+}

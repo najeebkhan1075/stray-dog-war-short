@@ -1,0 +1,1057 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "nineteen",
+  "start": 0.17,
+  "end": 0.561
+ },
+ {
+  "word": "twenty-five,",
+  "start": 0.601,
+  "end": 1.166
+ },
+ {
+  "word": "a",
+  "start": 1.206,
+  "end": 1.293
+ },
+ {
+  "word": "stray",
+  "start": 1.333,
+  "end": 1.594
+ },
+ {
+  "word": "dog",
+  "start": 1.634,
+  "end": 1.808
+ },
+ {
+  "word": "crossed",
+  "start": 1.848,
+  "end": 2.195
+ },
+ {
+  "word": "a",
+  "start": 2.235,
+  "end": 2.322
+ },
+ {
+  "word": "border,",
+  "start": 2.362,
+  "end": 2.71
+ },
+ {
+  "word": "and",
+  "start": 2.75,
+  "end": 2.923
+ },
+ {
+  "word": "two",
+  "start": 2.963,
+  "end": 3.137
+ },
+ {
+  "word": "armies",
+  "start": 3.177,
+  "end": 3.481
+ },
+ {
+  "word": "followed.",
+  "start": 3.521,
+  "end": 3.956
+ },
+ {
+  "word": "Greece",
+  "start": 3.956,
+  "end": 4.271
+ },
+ {
+  "word": "and",
+  "start": 4.311,
+  "end": 4.491
+ },
+ {
+  "word": "Bulgaria",
+  "start": 4.531,
+  "end": 4.937
+ },
+ {
+  "word": "had",
+  "start": 4.977,
+  "end": 5.157
+ },
+ {
+  "word": "argued",
+  "start": 5.197,
+  "end": 5.513
+ },
+ {
+  "word": "over",
+  "start": 5.553,
+  "end": 5.778
+ },
+ {
+  "word": "Macedonia",
+  "start": 5.818,
+  "end": 6.268
+ },
+ {
+  "word": "for",
+  "start": 6.308,
+  "end": 6.489
+ },
+ {
+  "word": "years,",
+  "start": 6.529,
+  "end": 6.844
+ },
+ {
+  "word": "so",
+  "start": 6.884,
+  "end": 7.019
+ },
+ {
+  "word": "their",
+  "start": 7.059,
+  "end": 7.329
+ },
+ {
+  "word": "frontier",
+  "start": 7.369,
+  "end": 7.775
+ },
+ {
+  "word": "near",
+  "start": 7.815,
+  "end": 8.04
+ },
+ {
+  "word": "Petrich",
+  "start": 8.08,
+  "end": 8.441
+ },
+ {
+  "word": "was",
+  "start": 8.481,
+  "end": 8.661
+ },
+ {
+  "word": "already",
+  "start": 8.701,
+  "end": 9.061
+ },
+ {
+  "word": "tense.",
+  "start": 9.101,
+  "end": 9.417
+ },
+ {
+  "word": "On",
+  "start": 9.417,
+  "end": 9.543
+ },
+ {
+  "word": "the",
+  "start": 9.583,
+  "end": 9.751
+ },
+ {
+  "word": "eighteenth",
+  "start": 9.791,
+  "end": 10.255
+ },
+ {
+  "word": "of",
+  "start": 10.295,
+  "end": 10.421
+ },
+ {
+  "word": "October,",
+  "start": 10.461,
+  "end": 10.84
+ },
+ {
+  "word": "a",
+  "start": 10.88,
+  "end": 10.965
+ },
+ {
+  "word": "Greek",
+  "start": 11.005,
+  "end": 11.257
+ },
+ {
+  "word": "soldier",
+  "start": 11.297,
+  "end": 11.634
+ },
+ {
+  "word": "reportedly",
+  "start": 11.674,
+  "end": 12.138
+ },
+ {
+  "word": "chased",
+  "start": 12.178,
+  "end": 12.473
+ },
+ {
+  "word": "his",
+  "start": 12.513,
+  "end": 12.681
+ },
+ {
+  "word": "stray",
+  "start": 12.721,
+  "end": 12.974
+ },
+ {
+  "word": "dog",
+  "start": 13.014,
+  "end": 13.182
+ },
+ {
+  "word": "across",
+  "start": 13.222,
+  "end": 13.517
+ },
+ {
+  "word": "the",
+  "start": 13.557,
+  "end": 13.726
+ },
+ {
+  "word": "Demir",
+  "start": 13.766,
+  "end": 14.018
+ },
+ {
+  "word": "Kapia",
+  "start": 14.058,
+  "end": 14.311
+ },
+ {
+  "word": "pass.",
+  "start": 14.351,
+  "end": 14.604
+ },
+ {
+  "word": "Bulgarian",
+  "start": 14.604,
+  "end": 15.033
+ },
+ {
+  "word": "sentries",
+  "start": 15.073,
+  "end": 15.459
+ },
+ {
+  "word": "fired",
+  "start": 15.499,
+  "end": 15.756
+ },
+ {
+  "word": "and",
+  "start": 15.796,
+  "end": 15.967
+ },
+ {
+  "word": "killed",
+  "start": 16.007,
+  "end": 16.308
+ },
+ {
+  "word": "him.",
+  "start": 16.348,
+  "end": 16.562
+ },
+ {
+  "word": "Greece",
+  "start": 16.562,
+  "end": 16.858
+ },
+ {
+  "word": "claimed",
+  "start": 16.898,
+  "end": 17.236
+ },
+ {
+  "word": "its",
+  "start": 17.276,
+  "end": 17.444
+ },
+ {
+  "word": "outpost",
+  "start": 17.484,
+  "end": 17.822
+ },
+ {
+  "word": "had",
+  "start": 17.862,
+  "end": 18.031
+ },
+ {
+  "word": "been",
+  "start": 18.071,
+  "end": 18.282
+ },
+ {
+  "word": "attacked",
+  "start": 18.322,
+  "end": 18.702
+ },
+ {
+  "word": "instead.",
+  "start": 18.742,
+  "end": 19.122
+ },
+ {
+  "word": "Bulgaria",
+  "start": 19.122,
+  "end": 19.514
+ },
+ {
+  "word": "called",
+  "start": 19.554,
+  "end": 19.858
+ },
+ {
+  "word": "it",
+  "start": 19.898,
+  "end": 20.028
+ },
+ {
+  "word": "a",
+  "start": 20.068,
+  "end": 20.155
+ },
+ {
+  "word": "misunderstanding",
+  "start": 20.195,
+  "end": 20.934
+ },
+ {
+  "word": "and",
+  "start": 20.974,
+  "end": 21.148
+ },
+ {
+  "word": "offered",
+  "start": 21.188,
+  "end": 21.535
+ },
+ {
+  "word": "a",
+  "start": 21.575,
+  "end": 21.662
+ },
+ {
+  "word": "joint",
+  "start": 21.702,
+  "end": 21.963
+ },
+ {
+  "word": "inquiry.",
+  "start": 22.003,
+  "end": 22.394
+ },
+ {
+  "word": "Greece",
+  "start": 22.394,
+  "end": 22.707
+ },
+ {
+  "word": "demanded",
+  "start": 22.747,
+  "end": 23.148
+ },
+ {
+  "word": "punishment,",
+  "start": 23.188,
+  "end": 23.724
+ },
+ {
+  "word": "an",
+  "start": 23.764,
+  "end": 23.898
+ },
+ {
+  "word": "apology,",
+  "start": 23.938,
+  "end": 24.34
+ },
+ {
+  "word": "and",
+  "start": 24.38,
+  "end": 24.558
+ },
+ {
+  "word": "compensation",
+  "start": 24.598,
+  "end": 25.179
+ },
+ {
+  "word": "within",
+  "start": 25.219,
+  "end": 25.531
+ },
+ {
+  "word": "forty-eight",
+  "start": 25.571,
+  "end": 26.107
+ },
+ {
+  "word": "hours.",
+  "start": 26.147,
+  "end": 26.459
+ },
+ {
+  "word": "Luckily,",
+  "start": 26.459,
+  "end": 26.879
+ },
+ {
+  "word": "diplomats",
+  "start": 26.919,
+  "end": 27.384
+ },
+ {
+  "word": "had",
+  "start": 27.424,
+  "end": 27.611
+ },
+ {
+  "word": "two",
+  "start": 27.651,
+  "end": 27.837
+ },
+ {
+  "word": "days",
+  "start": 27.877,
+  "end": 28.11
+ },
+ {
+  "word": "to",
+  "start": 28.15,
+  "end": 28.29
+ },
+ {
+  "word": "talk.",
+  "start": 28.33,
+  "end": 28.609
+ },
+ {
+  "word": "Unluckily,",
+  "start": 28.609,
+  "end": 29.107
+ },
+ {
+  "word": "neither",
+  "start": 29.147,
+  "end": 29.509
+ },
+ {
+  "word": "side",
+  "start": 29.549,
+  "end": 29.775
+ },
+ {
+  "word": "trusted",
+  "start": 29.815,
+  "end": 30.177
+ },
+ {
+  "word": "the",
+  "start": 30.217,
+  "end": 30.398
+ },
+ {
+  "word": "other",
+  "start": 30.438,
+  "end": 30.709
+ },
+ {
+  "word": "enough",
+  "start": 30.749,
+  "end": 31.066
+ },
+ {
+  "word": "to",
+  "start": 31.106,
+  "end": 31.241
+ },
+ {
+  "word": "wait.",
+  "start": 31.281,
+  "end": 31.553
+ },
+ {
+  "word": "On",
+  "start": 31.553,
+  "end": 31.672
+ },
+ {
+  "word": "the",
+  "start": 31.712,
+  "end": 31.872
+ },
+ {
+  "word": "twenty-second,",
+  "start": 31.912,
+  "end": 32.51
+ },
+ {
+  "word": "Greek",
+  "start": 32.55,
+  "end": 32.789
+ },
+ {
+  "word": "troops",
+  "start": 32.829,
+  "end": 33.108
+ },
+ {
+  "word": "crossed",
+  "start": 33.148,
+  "end": 33.467
+ },
+ {
+  "word": "into",
+  "start": 33.507,
+  "end": 33.707
+ },
+ {
+  "word": "Bulgaria",
+  "start": 33.747,
+  "end": 34.105
+ },
+ {
+  "word": "and",
+  "start": 34.145,
+  "end": 34.305
+ },
+ {
+  "word": "advanced",
+  "start": 34.345,
+  "end": 34.704
+ },
+ {
+  "word": "on",
+  "start": 34.744,
+  "end": 34.863
+ },
+ {
+  "word": "Petrich.",
+  "start": 34.903,
+  "end": 35.262
+ },
+ {
+  "word": "Defenders",
+  "start": 35.262,
+  "end": 35.65
+ },
+ {
+  "word": "dug",
+  "start": 35.69,
+  "end": 35.846
+ },
+ {
+  "word": "in",
+  "start": 35.886,
+  "end": 36.002
+ },
+ {
+  "word": "around",
+  "start": 36.042,
+  "end": 36.314
+ },
+ {
+  "word": "the",
+  "start": 36.354,
+  "end": 36.509
+ },
+ {
+  "word": "town,",
+  "start": 36.549,
+  "end": 36.782
+ },
+ {
+  "word": "and",
+  "start": 36.822,
+  "end": 36.977
+ },
+ {
+  "word": "both",
+  "start": 37.017,
+  "end": 37.211
+ },
+ {
+  "word": "sides",
+  "start": 37.251,
+  "end": 37.484
+ },
+ {
+  "word": "rushed",
+  "start": 37.524,
+  "end": 37.796
+ },
+ {
+  "word": "reinforcements",
+  "start": 37.836,
+  "end": 38.418
+ },
+ {
+  "word": "to",
+  "start": 38.458,
+  "end": 38.574
+ },
+ {
+  "word": "the",
+  "start": 38.614,
+  "end": 38.77
+ },
+ {
+  "word": "hills.",
+  "start": 38.81,
+  "end": 39.081
+ },
+ {
+  "word": "The",
+  "start": 39.081,
+  "end": 39.245
+ },
+ {
+  "word": "fighting",
+  "start": 39.285,
+  "end": 39.654
+ },
+ {
+  "word": "was",
+  "start": 39.694,
+  "end": 39.858
+ },
+ {
+  "word": "brief,",
+  "start": 39.898,
+  "end": 40.184
+ },
+ {
+  "word": "but",
+  "start": 40.224,
+  "end": 40.388
+ },
+ {
+  "word": "not",
+  "start": 40.428,
+  "end": 40.592
+ },
+ {
+  "word": "harmless:",
+  "start": 40.632,
+  "end": 41.042
+ },
+ {
+  "word": "about",
+  "start": 41.082,
+  "end": 41.327
+ },
+ {
+  "word": "fifty",
+  "start": 41.367,
+  "end": 41.613
+ },
+ {
+  "word": "people",
+  "start": 41.653,
+  "end": 41.94
+ },
+ {
+  "word": "died",
+  "start": 41.98,
+  "end": 42.185
+ },
+ {
+  "word": "on",
+  "start": 42.225,
+  "end": 42.348
+ },
+ {
+  "word": "the",
+  "start": 42.388,
+  "end": 42.551
+ },
+ {
+  "word": "Bulgarian",
+  "start": 42.591,
+  "end": 43.001
+ },
+ {
+  "word": "side,",
+  "start": 43.041,
+  "end": 43.287
+ },
+ {
+  "word": "mostly",
+  "start": 43.327,
+  "end": 43.614
+ },
+ {
+  "word": "civilians.",
+  "start": 43.654,
+  "end": 44.104
+ },
+ {
+  "word": "Think",
+  "start": 44.104,
+  "end": 44.368
+ },
+ {
+  "word": "of",
+  "start": 44.408,
+  "end": 44.54
+ },
+ {
+  "word": "a",
+  "start": 44.58,
+  "end": 44.669
+ },
+ {
+  "word": "spark",
+  "start": 44.709,
+  "end": 44.973
+ },
+ {
+  "word": "in",
+  "start": 45.013,
+  "end": 45.145
+ },
+ {
+  "word": "a",
+  "start": 45.185,
+  "end": 45.273
+ },
+ {
+  "word": "room",
+  "start": 45.313,
+  "end": 45.533
+ },
+ {
+  "word": "soaked",
+  "start": 45.573,
+  "end": 45.881
+ },
+ {
+  "word": "in",
+  "start": 45.921,
+  "end": 46.053
+ },
+ {
+  "word": "petrol.",
+  "start": 46.093,
+  "end": 46.446
+ },
+ {
+  "word": "The",
+  "start": 46.446,
+  "end": 46.648
+ },
+ {
+  "word": "dog",
+  "start": 46.688,
+  "end": 46.89
+ },
+ {
+  "word": "was",
+  "start": 46.93,
+  "end": 47.132
+ },
+ {
+  "word": "the",
+  "start": 47.172,
+  "end": 47.374
+ },
+ {
+  "word": "spark,",
+  "start": 47.414,
+  "end": 47.768
+ },
+ {
+  "word": "not",
+  "start": 47.808,
+  "end": 48.01
+ },
+ {
+  "word": "the",
+  "start": 48.05,
+  "end": 48.252
+ },
+ {
+  "word": "fuel.",
+  "start": 48.292,
+  "end": 48.595
+ },
+ {
+  "word": "Bulgaria",
+  "start": 48.595,
+  "end": 48.966
+ },
+ {
+  "word": "appealed",
+  "start": 49.006,
+  "end": 49.377
+ },
+ {
+  "word": "to",
+  "start": 49.417,
+  "end": 49.541
+ },
+ {
+  "word": "the",
+  "start": 49.581,
+  "end": 49.746
+ },
+ {
+  "word": "League",
+  "start": 49.786,
+  "end": 50.074
+ },
+ {
+  "word": "of",
+  "start": 50.114,
+  "end": 50.238
+ },
+ {
+  "word": "Nations,",
+  "start": 50.278,
+  "end": 50.649
+ },
+ {
+  "word": "which",
+  "start": 50.689,
+  "end": 50.936
+ },
+ {
+  "word": "ordered",
+  "start": 50.976,
+  "end": 51.305
+ },
+ {
+  "word": "an",
+  "start": 51.345,
+  "end": 51.469
+ },
+ {
+  "word": "immediate",
+  "start": 51.509,
+  "end": 51.921
+ },
+ {
+  "word": "ceasefire.",
+  "start": 51.961,
+  "end": 52.414
+ },
+ {
+  "word": "It",
+  "start": 52.414,
+  "end": 52.551
+ },
+ {
+  "word": "came",
+  "start": 52.591,
+  "end": 52.819
+ },
+ {
+  "word": "just",
+  "start": 52.859,
+  "end": 53.087
+ },
+ {
+  "word": "hours",
+  "start": 53.127,
+  "end": 53.4
+ },
+ {
+  "word": "before",
+  "start": 53.44,
+  "end": 53.76
+ },
+ {
+  "word": "a",
+  "start": 53.8,
+  "end": 53.891
+ },
+ {
+  "word": "larger",
+  "start": 53.931,
+  "end": 54.25
+ },
+ {
+  "word": "Greek",
+  "start": 54.29,
+  "end": 54.563
+ },
+ {
+  "word": "attack",
+  "start": 54.603,
+  "end": 54.922
+ },
+ {
+  "word": "on",
+  "start": 54.962,
+  "end": 55.099
+ },
+ {
+  "word": "Petrich.",
+  "start": 55.139,
+  "end": 55.549
+ },
+ {
+  "word": "The",
+  "start": 55.549,
+  "end": 55.703
+ },
+ {
+  "word": "League",
+  "start": 55.743,
+  "end": 56.012
+ },
+ {
+  "word": "ordered",
+  "start": 56.052,
+  "end": 56.36
+ },
+ {
+  "word": "Greece",
+  "start": 56.4,
+  "end": 56.669
+ },
+ {
+  "word": "to",
+  "start": 56.709,
+  "end": 56.824
+ },
+ {
+  "word": "withdraw",
+  "start": 56.864,
+  "end": 57.21
+ },
+ {
+  "word": "and",
+  "start": 57.25,
+  "end": 57.404
+ },
+ {
+  "word": "pay",
+  "start": 57.444,
+  "end": 57.597
+ },
+ {
+  "word": "forty-five",
+  "start": 57.637,
+  "end": 58.06
+ },
+ {
+  "word": "thousand",
+  "start": 58.1,
+  "end": 58.446
+ },
+ {
+  "word": "pounds.",
+  "start": 58.486,
+  "end": 58.794
+ },
+ {
+  "word": "Both",
+  "start": 58.794,
+  "end": 59.054
+ },
+ {
+  "word": "countries",
+  "start": 59.094,
+  "end": 59.616
+ },
+ {
+  "word": "accepted.",
+  "start": 59.656,
+  "end": 60.177
+ },
+ {
+  "word": "So",
+  "start": 60.177,
+  "end": 60.31
+ },
+ {
+  "word": "the",
+  "start": 60.35,
+  "end": 60.528
+ },
+ {
+  "word": "dog",
+  "start": 60.568,
+  "end": 60.745
+ },
+ {
+  "word": "crossed",
+  "start": 60.785,
+  "end": 61.139
+ },
+ {
+  "word": "a",
+  "start": 61.179,
+  "end": 61.268
+ },
+ {
+  "word": "line",
+  "start": 61.308,
+  "end": 61.529
+ },
+ {
+  "word": "on",
+  "start": 61.569,
+  "end": 61.702
+ },
+ {
+  "word": "a",
+  "start": 61.742,
+  "end": 61.831
+ },
+ {
+  "word": "map;",
+  "start": 61.871,
+  "end": 62.092
+ },
+ {
+  "word": "people",
+  "start": 62.132,
+  "end": 62.443
+ },
+ {
+  "word": "chose",
+  "start": 62.483,
+  "end": 62.748
+ },
+ {
+  "word": "how",
+  "start": 62.788,
+  "end": 62.966
+ },
+ {
+  "word": "far",
+  "start": 63.006,
+  "end": 63.183
+ },
+ {
+  "word": "to",
+  "start": 63.223,
+  "end": 63.356
+ },
+ {
+  "word": "follow.",
+  "start": 63.396,
+  "end": 63.75
+ }
+]

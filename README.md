@@ -1,0 +1,4 @@
+# War of the Stray Dog short
+Queue 6 #8 cartoon 3D short: War of the Stray Dog / Incident at Petrich (1925) — dog reportedly crossed the Demir Kapia pass, sentries fired, 48-hour ultimatum, Greek advance on Petrich, about fifty Bulgarian-side deaths (mostly civilians), League of Nations ceasefire, withdrawal and £45,000 compensation. Respectful: no bodies, no jokes about the dead.
+Composition StrayDogShort, 1913 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/stray-dog-war-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks 0-95 … 1818-1912, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest, Release v1.0 video.mp4. GitHub is the render platform. Repo najeebkhan1075/stray-dog-war-short (no workflow files in repo push).

@@ -1,0 +1,15 @@
+{
+ "duration_s": 63.75,
+ "flash": [119, 123],
+ "fps": 30,
+ "note": "1 hook dog crosses armies, 2 tense frontier Petrich, 3 chase Demir Kapia, 4 fired+claim, 5 joint inquiry, 6 ultimatum 48h, 7 luckily/unluckily, 8 invasion Petrich, 9 defenders hills, 10 deaths solemn street, 11 spark petrol, 12 League ceasefire, 13 withdraw pay golden, 14 callback dog border golden",
+ "shots": [
+  {"id": 1, "a": 0, "b": 119}, {"id": 2, "a": 119, "b": 283},
+  {"id": 3, "a": 283, "b": 438}, {"id": 4, "a": 438, "b": 574},
+  {"id": 5, "a": 574, "b": 672}, {"id": 6, "a": 672, "b": 794},
+  {"id": 7, "a": 794, "b": 947}, {"id": 8, "a": 947, "b": 1058},
+  {"id": 9, "a": 1058, "b": 1172}, {"id": 10, "a": 1172, "b": 1323},
+  {"id": 11, "a": 1323, "b": 1458}, {"id": 12, "a": 1458, "b": 1666},
+  {"id": 13, "a": 1666, "b": 1805}, {"id": 14, "a": 1805, "b": 1913}
+ ]
+}
